@@ -1,0 +1,103 @@
+/* Estilos para la tarjeta principal (Si no la tenías definida) */
+.cartao {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Sección de Pilares / Valores */
+.agro-pilares {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.pilar {
+    background-color: rgba(129, 199, 132, 0.05); /* Toque sutil de verde */
+    border-left: 4px solid #81c784; /* Línea verde brillante a la izquierda */
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.pilar h3 {
+    color: #81c784;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.pilar p {
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+/* Estilos del Formulario */
+.formulario-secao {
+    max-width: 600px;
+    margin: 0 auto 40px auto; /* Centra el formulario */
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 1rem;
+    color: #a5d6a7;
+    margin-top: -20px;
+    margin-bottom: 25px;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-campo label {
+    color: #e8f5e9;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.grupo-campo input, 
+.grupo-campo textarea {
+    background-color: #1c1f01; /* Fondo muy oscuro para los inputs */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    padding: 12px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.grupo-campo input:focus, 
+.grupo-campo textarea:focus {
+    outline: none;
+    border-color: #81c784; /* El borde se ilumina en verde al hacer clic */
+}
+
+/* Botón de envío */
+.btn-enviar {
+    background-color: #81c784;
+    color: #1c1f01; /* Texto oscuro para contrastar con el botón claro */
+    border: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-enviar:hover {
+    background-color: #a5d6a7;
+}
+
+.btn-enviar:active {
+    transform: scale(0.98);
+}
